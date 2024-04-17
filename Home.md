@@ -597,7 +597,7 @@ version = -i /../path_to_astral/../astral-4.11.1/test_data/song_mammals.424.gene
 **Note**: the order of the options for the `[tree1]` section can differ from the above example when the config is automatically generated.
 
 
-# PhyloPhlAn metagenomic SGBs
+# PhyloPhlAn assign SGBs
 
 PhyloPhlAn 3 allows you to assign to each bin that comes from a metagenomic assembly analysis its closest species-level genome bins (SGBs, as defined in *[Pasolli, E et al. Cell (2019)](https://doi.org/10.1016/j.cell.2019.01.001)*).
 
