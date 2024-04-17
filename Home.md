@@ -56,7 +56,7 @@ phylophlan --version
 that should output:
 
 ~~~
-PhyloPhlAn version 3.1.11 (6 March 2024)
+PhyloPhlAn version 3.1.68 (6 March 2024)
 ~~~
 
 **Note**: The above version number and date might be different according to the version you have installed.
